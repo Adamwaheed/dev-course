@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register for Course - MentorCo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'purple-primary': '#8B5CF6',
+                        'blue-primary': '#3B82F6',
+                        'green-primary': '#10B981',
+                        'orange-primary': '#F59E0B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-gradient-to-br from-purple-50 to-blue-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-xl font-bold text-gray-900">MentorCo</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="index.html" class="text-gray-700 hover:text-purple-primary font-medium">Home</a>
+                        <a href="index.html#services" class="text-gray-700 hover:text-purple-primary font-medium">Services</a>
+                        <a href="index.html#about" class="text-gray-700 hover:text-purple-primary font-medium">About</a>
+                        <a href="index.html#contact" class="text-gray-700 hover:text-purple-primary font-medium">Contact</a>
+                    </div>
+                </div>
+                <a href="index.html" class="text-gray-700 hover:text-purple-primary font-medium">
+                    ← Back to Home
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Registration Section -->
+    <section class="py-20">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-gray-900 mb-4">Register for Course</h1>
+                <p class="text-xl text-gray-600">Take the first step towards transforming your career</p>
+            </div>
+
+            <!-- Registration Form -->
+            <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12">
+                <form id="registrationForm" class="space-y-6">
+                    <!-- Program Selection -->
+                    <div>
+                        <label for="program" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Select Program *
+                        </label>
+                        <select id="program" name="program" required 
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                            <option value="">Choose your program</option>
+                            <option value="career-guidance">Career Guidance - $150</option>
+                            <option value="coding-mentorship">Coding Mentorship - $200</option>
+                            <option value="complete-package">Complete Package - $300</option>
+                        </select>
+                    </div>
+
+                    <!-- Full Name -->
+                    <div>
+                        <label for="fullName" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Full Name *
+                        </label>
+                        <input type="text" id="fullName" name="fullName" required 
+                               placeholder="Enter your full name"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                    </div>
+
+                    <!-- Email Address -->
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Email Address *
+                        </label>
+                        <input type="email" id="email" name="email" required 
+                               placeholder="your.email@example.com"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                    </div>
+
+                    <!-- Mobile Number -->
+                    <div>
+                        <label for="mobile" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Mobile Number *
+                        </label>
+                        <input type="tel" id="mobile" name="mobile" required 
+                               placeholder="+1 (555) 123-4567"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                    </div>
+
+                    <!-- Age -->
+                    <div>
+                        <label for="age" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Age *
+                        </label>
+                        <input type="number" id="age" name="age" required min="16" max="100"
+                               placeholder="25"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                    </div>
+
+                    <!-- Experience Level -->
+                    <div>
+                        <label for="experience" class="block text-sm font-semibold text-gray-900 mb-3">
+                            Current Experience Level
+                        </label>
+                        <select id="experience" name="experience"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition">
+                            <option value="">Select your experience level</option>
+                            <option value="beginner">Beginner - Just starting out</option>
+                            <option value="intermediate">Intermediate - Some experience</option>
+                            <option value="advanced">Advanced - Experienced professional</option>
+                        </select>
+                    </div>
+
+                    <!-- Goals/Motivation -->
+                    <div>
+                        <label for="goals" class="block text-sm font-semibold text-gray-900 mb-3">
+                            What are your career goals? (Optional)
+                        </label>
+                        <textarea id="goals" name="goals" rows="4"
+                                  placeholder="Tell us about your career aspirations and what you hope to achieve..."
+                                  class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-purple-primary focus:border-transparent transition resize-none"></textarea>
+                    </div>
+
+                    <!-- Terms and Conditions -->
+                    <div class="flex items-start gap-3">
+                        <input type="checkbox" id="terms" name="terms" required
+                               class="mt-1 h-4 w-4 text-purple-primary focus:ring-purple-primary border-gray-300 rounded">
+                        <label for="terms" class="text-sm text-gray-600">
+                            I agree to the <a href="#" class="text-purple-primary hover:underline">Terms and Conditions</a> 
+                            and <a href="#" class="text-purple-primary hover:underline">Privacy Policy</a> *
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-6">
+                        <button type="submit" 
+                                class="w-full bg-gradient-to-r from-purple-primary to-blue-primary text-white py-4 rounded-xl font-semibold text-lg hover:from-purple-600 hover:to-blue-600 transition transform hover:scale-105 shadow-lg">
+                            Register Now
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Success Message (Hidden by default) -->
+                <div id="successMessage" class="hidden text-center py-8">
+                    <div class="text-6xl mb-4">🎉</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Registration Successful!</h3>
+                    <p class="text-gray-600 mb-6">Thank you for registering! We'll contact you within 24 hours to schedule your first session.</p>
+                    <a href="index.html" class="inline-block bg-purple-primary text-white px-6 py-3 rounded-full font-medium hover:bg-purple-600 transition">
+                        Return to Home
+                    </a>
+                </div>
+            </div>
+
+            <!-- Features -->
+            <div class="mt-16 grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">⚡</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Quick Setup</h3>
+                    <p class="text-gray-600 text-sm">Get started within 24 hours of registration</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">🔒</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">Secure & Private</h3>
+                    <p class="text-gray-600 text-sm">Your information is protected and confidential</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl">💬</span>
+                    </div>
+                    <h3 class="font-semibold text-gray-900 mb-2">24/7 Support</h3>
+                    <p class="text-gray-600 text-sm">Get help whenever you need it</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Telegram Bot Configuration
+        const TELEGRAM_BOT_TOKEN = '5034751814:AAH-I8kAxfzjW9DZTFO43SeHQ8Gg3u6Am1M';
+        const TELEGRAM_CHAT_ID = 92170602; // Replace with your chat ID
+
+        // Function to send message to Telegram
+        async function sendToTelegram(formData) {
+            const message = `
+🎯 *New Course Registration*
+
+👤 *Name:* ${formData.fullName}
+📧 *Email:* ${formData.email}
+📱 *Mobile:* ${formData.mobile}
+🎂 *Age:* ${formData.age}
+📚 *Program:* ${formData.program}
+💼 *Experience:* ${formData.experience || 'Not specified'}
+🎯 *Goals:* ${formData.goals || 'Not specified'}
+
+📅 *Registration Time:* ${new Date().toLocaleString()}
+            `;
+
+            try {
+                const response = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        chat_id: TELEGRAM_CHAT_ID,
+                        text: message,
+                        parse_mode: 'Markdown'
+                    })
+                });
+
+                const result = await response.json();
+                return result.ok;
+            } catch (error) {
+                console.error('Error sending to Telegram:', error);
+                return false;
+            }
+        }
+
+        document.getElementById('registrationForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = {
+                program: formData.get('program'),
+                fullName: formData.get('fullName'),
+                email: formData.get('email'),
+                mobile: formData.get('mobile'),
+                age: formData.get('age'),
+                experience: formData.get('experience'),
+                goals: formData.get('goals')
+            };
+
+            // Show loading state
+            const submitButton = this.querySelector('button[type="submit"]');
+            const originalText = submitButton.innerHTML;
+            submitButton.innerHTML = 'Sending... ⏳';
+            submitButton.disabled = true;
+
+            // Send to Telegram
+            const success = await sendToTelegram(data);
+            
+            if (success) {
+                // Hide form and show success message
+                document.getElementById('registrationForm').classList.add('hidden');
+                document.getElementById('successMessage').classList.remove('hidden');
+            } else {
+                // Show error message
+                alert('There was an error sending your registration. Please try again or contact us directly.');
+                submitButton.innerHTML = originalText;
+                submitButton.disabled = false;
+            }
+        });
+
+        // Add some form validation styling
+        const inputs = document.querySelectorAll('input[required], select[required]');
+        inputs.forEach(input => {
+            input.addEventListener('invalid', function() {
+                this.classList.add('border-red-500');
+            });
+            
+            input.addEventListener('input', function() {
+                if (this.validity.valid) {
+                    this.classList.remove('border-red-500');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
