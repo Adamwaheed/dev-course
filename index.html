@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance & Coding Mentor Program</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'purple-primary': '#8B5CF6',
+                        'blue-primary': '#3B82F6',
+                        'green-primary': '#10B981',
+                        'orange-primary': '#F59E0B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-white">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h1 class="text-xl font-bold text-gray-900">MentorCo</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#" class="text-gray-700 hover:text-purple-primary font-medium">Home</a>
+                        <a href="#services" class="text-gray-700 hover:text-purple-primary font-medium">Services</a>
+                        <a href="#about" class="text-gray-700 hover:text-purple-primary font-medium">About</a>
+                        <a href="#contact" class="text-gray-700 hover:text-purple-primary font-medium">Contact</a>
+                    </div>
+                </div>
+                <button class="bg-black text-white px-6 py-2 rounded-full font-medium hover:bg-gray-800 transition">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-purple-50 to-blue-50 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl font-bold text-gray-900 leading-tight mb-6">
+                        Master New Skills with
+                        <span class="text-purple-primary">Professional Mentoring</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Get personalized career guidance and coding mentorship from industry professionals. 
+                        Build the skills you need to advance your career.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <button class="bg-black text-white px-8 py-3 rounded-full font-medium hover:bg-gray-800 transition">
+                            Start Learning
+                        </button>
+                        <button class="border border-gray-300 text-gray-700 px-8 py-3 rounded-full font-medium hover:bg-gray-50 transition">
+                            View Programs
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-6">
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">⭐</span>
+                            <span class="font-semibold">4.9</span>
+                            <span class="text-gray-600">rating</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl">👥</span>
+                            <span class="font-semibold">1000+</span>
+                            <span class="text-gray-600">students</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-gradient-to-br from-purple-100 to-blue-100 rounded-3xl p-8 h-96 flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="text-6xl mb-4">💻</div>
+                            <h3 class="text-xl font-semibold text-gray-800">Interactive Learning</h3>
+                            <p class="text-gray-600 mt-2">One-on-one mentoring sessions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Mentoring Programs</h2>
+                <p class="text-xl text-gray-600">Choose the program that fits your career goals</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Career Guidance -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-8 hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Career Guidance</h3>
+                    <p class="text-gray-600 mb-6">Get personalized career advice, resume reviews, and interview preparation from industry experts.</p>
+                    <ul class="space-y-2 mb-8">
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">1-on-1 career counseling</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Resume & LinkedIn optimization</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Interview preparation</span>
+                        </li>
+                    </ul>
+                    <div class="text-3xl font-bold text-gray-900 mb-4">$150</div>
+                    <button class="w-full bg-purple-primary text-white py-3 rounded-full font-medium hover:bg-purple-600 transition">
+                        Choose Plan
+                    </button>
+                </div>
+
+                <!-- Coding Mentorship -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 hover:shadow-lg transition border-2 border-blue-200">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Coding Mentorship</h3>
+                    <p class="text-gray-600 mb-6">Learn programming from scratch or advance your skills with hands-on projects and code reviews.</p>
+                    <ul class="space-y-2 mb-8">
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Live coding sessions</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Code reviews & feedback</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Project-based learning</span>
+                        </li>
+                    </ul>
+                    <div class="text-3xl font-bold text-gray-900 mb-4">$200</div>
+                    <button class="w-full bg-blue-primary text-white py-3 rounded-full font-medium hover:bg-blue-600 transition">
+                        Most Popular
+                    </button>
+                </div>
+
+                <!-- Complete Package -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Complete Package</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive program combining career guidance with intensive coding mentorship.</p>
+                    <ul class="space-y-2 mb-8">
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Everything in both programs</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Weekly progress reviews</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <span class="text-green-primary">✓</span>
+                            <span class="text-gray-700">Job placement assistance</span>
+                        </li>
+                    </ul>
+                    <div class="text-3xl font-bold text-gray-900 mb-4">$300</div>
+                    <button class="w-full bg-green-primary text-white py-3 rounded-full font-medium hover:bg-green-600 transition">
+                        Best Value
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Why Choose Our Mentoring Program?</h2>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Our mentors are industry professionals with years of experience who are passionate about helping others succeed.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-purple-primary text-white p-2 rounded-lg">
+                                <span class="text-xl">🎓</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Expert Mentors</h3>
+                                <p class="text-gray-600">Learn from professionals working at top tech companies</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-primary text-white p-2 rounded-lg">
+                                <span class="text-xl">⚡</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Personalized Learning</h3>
+                                <p class="text-gray-600">Customized curriculum based on your goals and skill level</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-green-primary text-white p-2 rounded-lg">
+                                <span class="text-xl">🤝</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-900 mb-2">Ongoing Support</h3>
+                                <p class="text-gray-600">Get help whenever you need it with 24/7 community support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-br from-orange-100 to-red-100 rounded-3xl p-8 h-96 flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">📈</div>
+                        <h3 class="text-xl font-semibold text-gray-800">Track Your Progress</h3>
+                        <p class="text-gray-600 mt-2">Monitor your growth with detailed analytics</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-black text-white">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-6">Ready to Transform Your Career?</h2>
+            <p class="text-xl text-gray-300 mb-8">
+                Join thousands of professionals who have accelerated their careers with our mentoring program.
+            </p>
+            <button class="bg-purple-primary text-white px-8 py-4 rounded-full font-medium text-lg hover:bg-purple-600 transition">
+                Start Your Journey Today
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">MentorCo</h3>
+                    <p class="text-gray-400">Empowering careers through personalized mentorship and coding education.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Programs</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Career Guidance</a></li>
+                        <li><a href="#" class="hover:text-white transition">Coding Mentorship</a></li>
+                        <li><a href="#" class="hover:text-white transition">Complete Package</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">About</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                        <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>hello@mentorco.com</li>
+                        <li>+1 (555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 MentorCo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
